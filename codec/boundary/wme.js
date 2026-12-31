@@ -1,6 +1,6 @@
 /** Web MiniDisc API v1 adapter. Heavy encoding uses the existing codec worker. */
 const CODEC = 'A3+'
-const BITRATES = [48, 64, 192, 256, 352]
+const BITRATES = [48, 64, 96, 128, 160, 192, 256, 320, 352]
 
 export default class CartaWmeEncoder {
   static customConstructionParameters = []

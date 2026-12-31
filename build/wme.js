@@ -54,7 +54,7 @@ async function main() {
       encoderId: pkg.name,
       userFriendlyName: 'Carta5 (ATRAC3plus)',
       description:
-        'ATRAC3plus codec for Hi-MD recording. Stereo, 44.1 kHz; 48, 64, 192, 256, 352 kbps. Not for standard MD LP2/LP4.',
+        'ATRAC3plus codec for Hi-MD recording. Stereo, 44.1 kHz; 48, 64, 96, 128, 160, 192, 256, 320, 352 kbps. Not for standard MD LP2/LP4.',
       version: pkg.version,
       encoderDependencies: [],
       apiVersion: '1',
